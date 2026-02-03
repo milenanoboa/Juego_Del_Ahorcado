@@ -8,8 +8,8 @@ import random
 class HangmanModel:
     def __init__(self):
         self.palabras = [
-            "monitor", "microfono", "televisor", "telefono", "caja",
-            "fibron", "teclado", "pc", "collar", "manzana"
+            "monalisa", "lalalaland", "luciernagas", "guernica", "venus",
+            "francia", "estrellas", "luna", "mar", "italia"
         ]
         self.palabra_secreta = ""
         self.palabra_progreso = ""
