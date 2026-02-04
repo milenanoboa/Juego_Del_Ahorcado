@@ -41,3 +41,18 @@ class HangmanModel:
                 - es_correcta (bool): True si la letra está en la palabra
                 - mensaje (str): Mensaje descriptivo del resultado
         """
+         # Convertir a minúscula para comparación uniforme
+        letra = letra.lower()
+        
+        # VALIDACIÓN 1: Verificar que sea una sola letra alfabética
+        # Utiliza estructura condicional para validar el formato de entrada
+        if len(letra) != 1 or not letra.isalpha():
+            return False, "Ingresa solo una letra válida"
+        
+        # VALIDACIÓN 2: Verificar que la letra no haya sido usada antes
+        # Esto evita que el jugador pierda vidas por letras repetidas
+        if letra in self.letras_usadas:
+            return False, "Ya usaste esa letra"
+        
+        # Agregar la letra a la lista de letras usadas
+        self.letras_usadas.append(letra)
